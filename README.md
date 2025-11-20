@@ -104,17 +104,17 @@ These are some screenshots from my original coursework showing the outputs I rec
 
 2. **String Indexing for Labels (Categories)**
 
-    <img src="screenshots/Screenshot_(02).png" alt="Screenshot" width="800"/>
+    <img src="screenshots/Screenshot_(02).png" alt="Screenshot" width="600"/>
 
     *Top 5 rows’ categories (topics) and their index*
 
 3. **Classifier – Logistic Regression**
 
-    <img src="screenshots/Screenshot_(03).png" alt="Screenshot" width="800"/>
+    <img src="screenshots/Screenshot_(03).png" alt="Screenshot" width="600"/>
 
 4. **Evaluation**
 
-    <img src="screenshots/Screenshot_(04).png" alt="Screenshot" width="800"/>
+    <img src="screenshots/Screenshot_(04).png" alt="Screenshot" width="600"/>
 
     *Test Accuracy Output: (42%)*
 
@@ -127,7 +127,7 @@ These are some screenshots from my original coursework showing the outputs I rec
 
 5.  **Confusion Matrix Overview**
 
-    <img src="screenshots/Screenshot_(05).png" alt="Screenshot" width="200"/>
+    <img src="screenshots/Screenshot_(05).png" alt="Screenshot" width="300"/>
 
 ---
 
